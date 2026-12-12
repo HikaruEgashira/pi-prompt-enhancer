@@ -1,0 +1,8 @@
+{
+  "$schema": "https://z4k4vysh5be2tps2kbiawavwh40tuyee.lambda-url.ap-northeast-1.on.aws/schema/f94a8ca1c3396d66ffb14b89/service.schema.json",
+  "service": "HikaruEgashira/pi-prompt-enhancer",
+  "environment": "staging",
+  "telemetry": {
+    "enabled": true
+  }
+}
