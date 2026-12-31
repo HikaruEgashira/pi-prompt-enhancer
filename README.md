@@ -62,6 +62,10 @@ Claude の [prompting best practices](https://platform.claude.com/docs/en/build-
 | `π TYPESAFE_API_KEY 未設定` | キーが環境に入っていない |
 | `π jev 失敗: ...` | 呼び出しに失敗した。プロンプトは素通りする |
 
+## PR の検証
+
+`main` 向けの PR では、[Test](.github/workflows/test.yml) の `test` ジョブが `pnpm typecheck` と `pnpm test` を実行します。
+
 ## ライセンス
 
 MIT
